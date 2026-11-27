@@ -1,2 +1,36 @@
-# home-web-proxy-blocklist-Copy
-A curated AdGuard Home DNS blocklist for browser-based web proxies, proxy websites and URL unblockers.
+# Home Web Proxy Blocklist
+
+A curated DNS blocklist for AdGuard Home.
+
+## Purpose
+
+This list blocks known browser-based web proxies, web unblockers and proxy-directory websites that may be used to bypass network-level website restrictions.
+
+## Compatibility
+
+- AdGuard Home
+- AdGuard DNS
+- AdGuard-compatible DNS filtering
+
+## Installation
+
+Add the raw `web-proxies.txt` URL to AdGuard Home:
+
+1. Open AdGuard Home.
+2. Go to **Filters → DNS blocklists**.
+3. Select **Add blocklist → Add a custom list**.
+4. Enter the raw GitHub URL for `web-proxies.txt`.
+
+## Scope
+
+This list focuses on browser-based proxy services. It is not intended to block all VPN services, encrypted DNS providers or Tor.
+
+Tailscale and Proton VPN are deliberately excluded.
+
+## Maintenance
+
+Domains are reviewed and updated as necessary. False positives and suggestions for additional domains can be reported through GitHub Issues.
+
+## Disclaimer
+
+Blocking is based on domain names. Some services may change domains, and blocking a domain may affect other services hosted on that domain.

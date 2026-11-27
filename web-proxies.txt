@@ -1,0 +1,60 @@
+! Title: Home Web Proxy Blocklist
+! Description: Blocks known browser-based web proxies, URL unblockers and proxy-directory websites.
+! Version: 2026-11-27
+! Expires: 1 day
+! Notes: Global AdGuard DNS rules. Exact domains only; no client tags.
+! Scope: Web proxies and browser-based unblockers. Not a general VPN, Tor or encrypted-DNS blocklist.
+!
+! Main web proxy services
+||proxfree.com^
+||proxysite.com^
+||proxyium.com^
+||croxyproxy.com^
+||croxy.network^
+||shifter.io^
+||trickybird.com^
+||proxpal.net^
+||proxypal.net^
+||hide.me^
+||vpnbook.com^
+||4everproxy.com^
+||kproxy.com^
+||hidester.com^
+||blockaway.net^
+||filterbypass.me^
+||genmirror.com^
+||zend2.com^
+||proxyorb.com^
+||freeproxyupdate.com^
+!
+! Proxy directories and proxy-list sites
+||spys.one^
+||workingproxysites.com^
+||freeproxylists.net^
+||proxysitelist.net^
+||dailyproxylist24.blogspot.com^
+!
+! Browser proxy / unblocker instances found in the supplied HaGeZi source
+||proxy.2d.su^
+||www-proxy.2d.su^
+||rammerhead.8bit.ca^
+||www-proxy.bdplab.cc^
+||womginx.ps.binary-person.dev^
+||nikonikoproxy.casacam.net^
+||rammerhead.casacam.net^
+||rammerhead.easterndns.com^
+||rammerhead.eu.org^
+||rammerhead.geometry-games.online^
+||rammerhead.x443.pw^
+||rammerhead.org^
+||webproxy.ich-war-hier.de^
+||unblocksites.co.uk^
+||onlineproxy.co.uk^
+||ninjaproxy.co.uk^
+||uk-proxy.co.uk^
+||proxyserver.co.in^
+||croxyproxy.co.in^
+||croxyproxy.com.in^
+||croxyproxy.my.id^
+||proxyium.com.in^
+||interstellar.nana.swift.cl^

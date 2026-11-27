@@ -17,6 +17,7 @@
 ||proxpal.net^
 ||proxypal.net^
 ||hide.me^
+||webproxy.stealthy.co^
 ||vpnbook.com^
 ||4everproxy.com^
 ||kproxy.com^

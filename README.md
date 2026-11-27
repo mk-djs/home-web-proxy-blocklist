@@ -34,3 +34,11 @@ Domains are reviewed and updated as necessary. False positives and suggestions f
 ## Disclaimer
 
 Blocking is based on domain names. Some services may change domains, and blocking a domain may affect other services hosted on that domain.
+
+## Acknowledgements
+
+Special thanks to [HaGeZi](https://github.com/hagezi) for maintaining excellent DNS blocklists and for the research that helped inform this project.
+
+This project uses selected domain references from HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass list as a starting point. The domains have been selectively reviewed and adapted for this project's narrower focus on browser-based web proxies.
+
+Original project: https://github.com/hagezi/dns-blocklists

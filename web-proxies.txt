@@ -10,6 +10,7 @@
 ||proxysite.com^
 ||proxyium.com^
 ||croxyproxy.com^
+||croxyproxy.rocks^
 ||croxy.network^
 ||shifter.io^
 ||trickybird.com^

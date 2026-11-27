@@ -6,15 +6,15 @@
 ! Scope: Web proxies and browser-based unblockers. Not a general VPN, Tor or encrypted-DNS blocklist.
 !
 ! Main web proxy services
-||proxfree.com^
+|||proxfree.com^
 ||proxysite.com^
 ||proxyium.com^
 ||croxyproxy.com^
+||croxyproxy.net^
 ||croxyproxy.rocks^
 ||croxy.network^
 ||shifter.io^
 ||trickybird.com^
-||proxpal.net^
 ||proxypal.net^
 ||hide.me^
 ||webproxy.stealthy.co^
@@ -22,7 +22,6 @@
 ||4everproxy.com^
 ||kproxy.com^
 ||hidester.com^
-||stealthy.co^
 ||blockaway.net^
 ||filterbypass.me^
 ||genmirror.com^
